@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "516753272813",
+    "project_id": "bayti-dz-38fe4",
+    "storage_bucket": "bayti-dz-38fe4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:516753272813:android:0d07a798902230e0bf01e4",
+        "android_client_info": {
+          "package_name": "com.example.bayti_dz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKYjpqCjdmela8oGgMIORffj03HDnW9Zg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
